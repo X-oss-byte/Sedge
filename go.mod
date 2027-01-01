@@ -1,6 +1,6 @@
 module github.com/NethermindEth/sedge
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/NethermindEth/posmoni v0.0.0-20221029014502-f0f0ab85c597
@@ -42,7 +42,7 @@ require (
 	github.com/subosito/gotenv v1.4.2 // indirect
 	golang.org/x/net v0.10.0 // indirect
 	golang.org/x/sys v0.12.0 // indirect
-	golang.org/x/text v0.9.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/cenkalti/backoff.v1 v1.1.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
